@@ -1,12 +1,12 @@
 <div align="center">
 
-# Kevin Ribeiro
+<img width="100%" alt="Kevin Ribeiro — Software Engineering Student" src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=220&section=header&text=Kevin%20Ribeiro&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=58&descSize=19" />
 
 **Software Engineering Student | Back-end Development | Automation**
 
 Building software, improving processes and turning ideas into practical solutions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-K3vinhoo-181717?style=for-the-badge&logo=github)](https://github.com/K3vinhoo)
+[![GitHub](https://img.shields.io/badge/GitHub-K3vinhoo-4169E1?style=for-the-badge&logo=github)](https://github.com/K3vinhoo)
 
 </div>
 
@@ -20,18 +20,18 @@ My goal is to develop reliable, maintainable software that solves real business 
 
 **Languages and back-end**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-4169E1?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-4169E1?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-4169E1?style=for-the-badge&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-4169E1?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 **Databases, version control and automation**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
-![SharePoint](https://img.shields.io/badge/SharePoint-038387?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-4169E1?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-4169E1?style=for-the-badge&logo=github&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power_Automate-4169E1?style=for-the-badge)
+![SharePoint](https://img.shields.io/badge/SharePoint-4169E1?style=for-the-badge)
 
 ## Featured projects
 
@@ -61,4 +61,8 @@ My goal is to develop reliable, maintainable software that solves real business 
 
 **Turning knowledge into practical solutions.**
 
+</div>
+
+<div align="center">
+  <img width="100%" alt="Royal blue footer" src="https://capsule-render.vercel.app/api?type=waving&color=4169E1&height=120&section=footer" />
 </div>
