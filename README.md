@@ -38,7 +38,7 @@ My goal is to develop reliable, maintainable software that solves real business 
 | Project | Description |
 | --- | --- |
 | [NexaOps](https://github.com/K3vinhoo/NexaOps) | Enterprise operations management system in development, with a focus on requirements engineering, relational database modeling and back-end design. |
-| [KAVOLT](https://k3vinhoo.github.io/KJ_Energia-Automacao/) | Technical services website for electrical installations, automation, security systems, industrial and fitness equipment maintenance. |
+| [KAVOLT](https://kavolt.kevinribeiro303.workers.dev) | Technical services website for electrical installations, automation, security systems, industrial and fitness equipment maintenance. |
 | [Academic projects](https://github.com/K3vinhoo/faculdade) | Repository dedicated to university studies and programming exercises. |
 
 ## Currently learning
